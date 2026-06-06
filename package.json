@@ -5,7 +5,8 @@
   "type": "module",
   "license": "GPL-3.0-or-later",
   "exports": {
-    ".": "./dist/index.js"
+    ".": "./dist/index.js",
+    "./ingest.js": "./dist/ingest.js"
   },
   "bin": {
     "law-ingest": "./dist/cli.js"

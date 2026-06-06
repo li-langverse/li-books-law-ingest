@@ -1,0 +1,16 @@
+[
+  {
+    "category_code": "EXP_KLEINUNTERNEHMER",
+    "receipt_fixture": "kleinunternehmer_invoice.json",
+    "expected_law_code": "UStG-19",
+    "expected_section_ref": "§19",
+    "expected_citation_contains": "Kleinunternehmer"
+  },
+  {
+    "category_code": "EXP_BEWIRTUNG_70",
+    "receipt_fixture": "bewirtung_receipt.json",
+    "expected_law_code": "EStG-4-5",
+    "expected_section_ref": "§4",
+    "expected_citation_contains": "70 Prozent"
+  }
+]
