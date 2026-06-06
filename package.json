@@ -1,0 +1,24 @@
+{
+  "name": "@li-langverse/li-books-law-ingest",
+  "version": "0.1.0",
+  "description": "li-books law corpus ingest — fetch, chunk, embed, refresh DE tax law",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "bin": {
+    "law-ingest": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/**/*.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
